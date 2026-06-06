@@ -61,3 +61,15 @@ Third-party art assets were used from Kenney.nl, including zombie sprites, candy
 
    ```bash
    git clone https://github.com/ArtemDiakov/Unity-Zombies-vs-DJs-2D-Tower-Defence.git
+
+2. Open the project in Unity.
+
+3. Let Unity regenerate the Library folder and project files.
+
+4. Open the main scene from the Assets folder.
+
+5. Press Play in the Unity Editor.
+
+## Notes
+
+This was a university game development project focused on Unity 2D, C#, gameplay programming, AI state behaviour, collision handling, spawning systems and UI integration.
